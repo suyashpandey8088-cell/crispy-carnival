@@ -1,0 +1,10 @@
+# required
+yt-dlp>=2024.1.0          # download source + captions from a URL
+imageio-ffmpeg>=0.4.9     # static ffmpeg fallback if your system has none
+
+# optional — only needed if the video has no subtitles at all
+# faster-whisper>=1.0.0
+
+# optional — only for bulk upload
+# google-api-python-client>=2.100.0
+# google-auth-oauthlib>=1.1.0

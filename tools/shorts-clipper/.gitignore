@@ -1,0 +1,6 @@
+clips/
+*.mp4
+*.ass
+*.pickle
+client_secret.json
+__pycache__/
